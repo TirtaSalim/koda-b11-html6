@@ -1,7 +1,14 @@
-## Membuat sebuah Navigation Bar 
+## Membuat landing page 
 
-Tangkapan layar ketika  di bawah breakpoit medium :
-![Di bawah breakpoint medium](image.png)
+landing page dengan menggunakan HTML5 dan CSS eksternal serta Flexbox agar tata letak lebih responsif .
 
-Tangkapan layar ketika di atas breakpoit medium :
-![Di atas breakpoint medium](image-1.png)
+berikut hasil pembuatan halaman web ketika di atas breakpoint medium :
+
+![tampilan halaman web ketika di atas breakpoint medium](image.png)
+
+
+berikut tampilan pembuatan halaman web ketika di bawah breakpoint medium :
+![tampilan halaman web ketika di bawah breakpoint medium](image-1.png)
+
+berikut inspirasi pembuatan halaman web : 
+![inspirasi halaman web](image-2.png)
